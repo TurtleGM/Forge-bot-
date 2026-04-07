@@ -1,6 +1,0 @@
-node_modules
-dist
-.env
-npm-debug.log*
-table-snapshot.txt
-table-snapshot-raw.json
