@@ -1,0 +1,16 @@
+{
+  "EBCE.Settings.botUrl.name": "Bot URL",
+  "EBCE.Settings.botUrl.hint": "Base URL of the EBCE D&D BOT service (e.g., https://example.com/foundry).",
+  "EBCE.Settings.sharedSecret.name": "Shared Secret",
+  "EBCE.Settings.sharedSecret.hint": "Must match the FOUNDRY_SHARED_SECRET value used by the bot service.",
+  "EBCE.Settings.pollInterval.name": "Poll Interval (seconds)",
+  "EBCE.Settings.pollInterval.hint": "How frequently the module fetches queued directives from the bot.",
+  "EBCE.Settings.forwardCommands.name": "Forward Chat Commands",
+  "EBCE.Settings.forwardCommands.hint": "When enabled, chat messages starting with '!' are sent to the bot service.",
+  "EBCE.Settings.forwardRedeems.name": "Forward Redeem Events",
+  "EBCE.Settings.forwardRedeems.hint": "When enabled, in-game triggers mirroring Twitch redeems are sent to the bot.",
+  "EBCE.Settings.debug.name": "Debug Logging",
+  "EBCE.Settings.debug.hint": "Output verbose logs to the console for troubleshooting.",
+  "EBCE.Settings.summonFolderName.name": "Summon Folder Name",
+  "EBCE.Settings.summonFolderName.hint": "Name of the Actor folder containing CR subfolders (Mini CR, Small CR, Medium CR, Moderate CR). Create this folder in the Actors tab and add monster actors to each subfolder."
+}

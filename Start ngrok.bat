@@ -1,0 +1,3 @@
+@echo off
+ngrok http 4000
+pause

@@ -1,0 +1,28 @@
+{
+  "name": "dnd-monster-lookup",
+  "version": "1.0.0",
+  "description": "D&D monster lookup bot - official stats, mythological origins, and properly cited sources",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "monster": "dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "monster": "tsx src/cli.ts"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["dnd", "dungeons-and-dragons", "monster", "5e", "open5e"],
+  "dependencies": {
+    "duck-duck-scrape": "^2.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.2"
+  }
+}

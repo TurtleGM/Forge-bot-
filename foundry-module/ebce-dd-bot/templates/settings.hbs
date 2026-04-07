@@ -1,0 +1,37 @@
+<form class="ebce-settings">
+  <div class="form-group">
+    <label>{{localize "EBCE.Settings.botUrl.name"}}</label>
+    <input type="text" name="botUrl" value="{{botUrl}}" placeholder="https://example.com/foundry" />
+    <p class="notes">{{localize "EBCE.Settings.botUrl.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "EBCE.Settings.sharedSecret.name"}}</label>
+    <input type="password" name="sharedSecret" value="{{sharedSecret}}" />
+    <p class="notes">{{localize "EBCE.Settings.sharedSecret.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "EBCE.Settings.pollInterval.name"}}</label>
+    <input type="number" min="5" step="1" name="pollInterval" value="{{pollInterval}}" />
+    <p class="notes">{{localize "EBCE.Settings.pollInterval.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "EBCE.Settings.forwardCommands.name"}}</label>
+    <input type="checkbox" name="forwardCommands" {{checked forwardCommands}} />
+    <p class="notes">{{localize "EBCE.Settings.forwardCommands.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "EBCE.Settings.forwardRedeems.name"}}</label>
+    <input type="checkbox" name="forwardRedeems" {{checked forwardRedeems}} />
+    <p class="notes">{{localize "EBCE.Settings.forwardRedeems.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "EBCE.Settings.debug.name"}}</label>
+    <input type="checkbox" name="debug" {{checked debug}} />
+    <p class="notes">{{localize "EBCE.Settings.debug.hint"}}</p>
+  </div>
+</form>

@@ -1,0 +1,36 @@
+{
+  "id": "ebce-dd-bot",
+  "title": "EBCE D&D BOT",
+  "description": "Bridge Twitch, OBS, and Foundry through the EBCE D&D BOT service.",
+  "authors": [
+    {
+      "name": "EBCE",
+      "discord": "",
+      "url": ""
+    }
+  ],
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "13"
+  },
+  "esmodules": ["scripts/tableReader.js", "scripts/monsterCommands.js", "scripts/main.js"],
+  "relationships": {
+    "systems": [],
+    "requires": [],
+    "recommends": []
+  },
+  "packs": [],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "license": "MIT",
+  "url": "",
+  "readme": "README.md",
+  "manifest": "",
+  "download": ""
+}
